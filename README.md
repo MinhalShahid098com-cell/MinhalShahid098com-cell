@@ -1,3 +1,12 @@
+
+<h2 align="center">🐍 My Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MinhalShahid098com-cell/Contribution-Snake-Animation-/output/github-snake.svg"
+       alt="GitHub Contribution Snake"
+       width="100%">
+</p>
+
 <p align="center">
   <img src="./uploads/banner.png" width="100%" alt="Minhal Shahid Banner">
 </p>
