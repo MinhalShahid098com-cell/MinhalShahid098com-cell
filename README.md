@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Minhal Shahid Web Developer Banner">
+  <img src="./uploads/banner.png" width="100%" alt="Minhal Shahid Banner">
 </p>
 
 ## 👩‍💻 About Me
