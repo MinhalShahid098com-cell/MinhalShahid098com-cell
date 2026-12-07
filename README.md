@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./uploads/banner.png" width="100%" alt="Minhal Shahid Banner">
+</p>
 
 <h2 align="center">🐍 My Contribution Snake</h2>
 
@@ -7,8 +10,16 @@
        width="100%">
 </p>
 
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="./uploads/banner.png" width="100%" alt="Minhal Shahid Banner">
+  <img src="https://github-readme-stats.vercel.app/api?username=MinhalShahid098com-cell&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://streak-stats.demolab.com?user=MinhalShahid098com-cell&theme=tokyonight" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MinhalShahid098com-cell&layout=compact&theme=tokyonight" height="165" />
 </p>
 
 ## 👩‍💻 About Me
